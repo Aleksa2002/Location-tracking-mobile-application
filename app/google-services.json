@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "25894474232",
+    "project_id": "findteacher-2d7f1",
+    "storage_bucket": "findteacher-2d7f1.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:25894474232:android:e8a5ab4b63b00ca2dec60d",
+        "android_client_info": {
+          "package_name": "com.example.findteacher"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBD_mhgppBqAPh1jKYoYnyBfQFMCilaKSY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
